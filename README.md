@@ -47,7 +47,7 @@ The closing check uses the last recorded balance in the full report after applyi
 
 ## Contribute
 
-[First contribution · Search using either date format](https://github.com/Leoooo07/StatementCheck/issues/1) · [Contribution guide](./CONTRIBUTING.md)
+See how a report about [date formats in transaction search](https://github.com/Leoooo07/StatementCheck/issues/1) led to a [proposed fix](https://github.com/Leoooo07/StatementCheck/pull/2). Before starting a change, check [open pull requests](https://github.com/Leoooo07/StatementCheck/pulls) and read the [contribution guide](./CONTRIBUTING.md).
 
 Run `node --test test.cjs` using Node.js 24 or newer. The tests use the embedded engine and a minimal DOM to exercise the page controls.
 
